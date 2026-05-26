@@ -9,7 +9,8 @@
 
 - I'm a Cloud IT, front-end and back-end enginner, studying at Viriginia Tech.
 
-- Expected to certified on AWS Cloud Practitioner by December.
+- Certified on AWS Cloud Practitioner.
+- AWS X KIRO Hackathon winner.
 
 
 ## 🔗 Links
