@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0a1834&height=230&section=header&text=Alejandro%20Lerma%20Alanis&fontSize=52&fontColor=ffffff&fontAlignY=40&fontStyle=bold&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20ML&descSize=18&descAlignY=60&descColor=cbd5e1&animation=fadeIn" width="100%" alt="Alejandro Lerma Alanis banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0a1834&height=230&section=header&text=Alejandro%20Lerma%20Alanis&fontSize=52&fontColor=ffffff&fontAlignY=40&fontStyle=bold&desc=Full-Stack%20Developer&descSize=18&descAlignY=58&descColor=cbd5e1&animation=fadeIn" width="100%" alt="Alejandro Lerma Alanis banner"/>
 </div>
 
 <div align="center">
@@ -75,16 +75,6 @@ analytics with React + Vite frontend live on Vercel
 
 </div>
 
-### Coding Time
-
-<div align="center">
-
-[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=alejandrolerma-dev&theme=tokyonight&hide_border=true)](https://wakatime.com/@alejandrolerma-dev)
-
-</div>
-
-> Requires a public WakaTime profile
-
 ### Contribution Snake
 
 <div align="center">
@@ -95,8 +85,6 @@ analytics with React + Vite frontend live on Vercel
 </picture>
 
 </div>
-
-> Requires GitHub Actions setup
 
 ---
 
