@@ -102,7 +102,7 @@ const alejandro = {
 </p>
 
 <p align="center">
-  <img src="./assets/ascii.svg" alt="animated ascii art" width="60%" />
+  <img src="./assets/ascii.svg" alt="Dormeet logo in animated ASCII art" width="60%" />
 </p>
 
 <!-- Footer -->
