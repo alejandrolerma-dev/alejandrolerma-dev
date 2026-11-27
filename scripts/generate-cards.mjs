@@ -83,7 +83,7 @@ const activeDays = sorted.filter(([, n]) => n > 0).length;
 
 // ---------- render ----------
 const W = 900, H = 330;
-const C = { bg: "#0b0f14", panel: "#0f161d", line: "#1f2a35", text: "#e6edf3", dim: "#7d8b99", green: "#22c55e", green2: "#4ade80" };
+const C = { bg: "#0b0f14", panel: "#0f161d", line: "#1f2a35", text: "#e6edf3", dim: "#7d8b99", accent: "#3b82f6", accent2: "#60a5fa" };
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
 const fmt = (n) => n.toLocaleString("en-US");
 const fmtDate = (iso) => (iso ? new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : "—");
@@ -99,11 +99,11 @@ const tileW = 196, tileGap = 12, tileX0 = 24, tileY = 62;
 const tilesSvg = tiles.map((t, i) => {
   const x = tileX0 + i * (tileW + tileGap);
   return `<g class="fade" style="animation-delay:${0.1 + i * 0.12}s">
-    <rect x="${x}" y="${tileY}" width="${tileW}" height="96" rx="10" fill="${C.panel}" stroke="${t.hot ? C.green : C.line}"/>
+    <rect x="${x}" y="${tileY}" width="${tileW}" height="96" rx="10" fill="${C.panel}" stroke="${t.hot ? C.accent : C.line}"/>
     <text x="${x + 16}" y="${tileY + 26}" fill="${C.dim}" font-size="11" letter-spacing="1" ${font}>${esc(t.label.toUpperCase())}</text>
-    <text x="${x + 16}" y="${tileY + 62}" fill="${t.hot ? C.green2 : C.text}" font-size="30" font-weight="700" ${font}>${esc(t.value)}</text>
+    <text x="${x + 16}" y="${tileY + 62}" fill="${t.hot ? C.accent2 : C.text}" font-size="30" font-weight="700" ${font}>${esc(t.value)}</text>
     <text x="${x + 16}" y="${tileY + 82}" fill="${C.dim}" font-size="11" ${font}>${esc(t.sub)}</text>
-    ${t.hot ? `<circle cx="${x + tileW - 18}" cy="${tileY + 22}" r="4" fill="${C.green}" class="pulse"/>` : ""}
+    ${t.hot ? `<circle cx="${x + tileW - 18}" cy="${tileY + 22}" r="4" fill="${C.accent}" class="pulse"/>` : ""}
   </g>`;
 }).join("");
 
@@ -114,7 +114,7 @@ const bw = chartW / last30.length;
 const bars = last30.map(([d, n], i) => {
   const h = n ? Math.max(4, (n / max) * (chartH - 18)) : 2;
   const x = chartX + i * bw + 2, y = chartY + chartH - h;
-  return `<rect class="bar" style="animation-delay:${0.4 + i * 0.025}s" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${n ? C.green : C.line}" opacity="${n ? (0.45 + 0.55 * (n / max)).toFixed(2) : 1}"><title>week of ${d}: ${n}</title></rect>`;
+  return `<rect class="bar" style="animation-delay:${0.4 + i * 0.025}s" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${n ? C.accent : C.line}" opacity="${n ? (0.45 + 0.55 * (n / max)).toFixed(2) : 1}"><title>week of ${d}: ${n}</title></rect>`;
 }).join("");
 
 const side = [
@@ -143,8 +143,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 </style>
 <rect width="${W}" height="${H}" rx="14" fill="${C.bg}" stroke="${C.line}"/>
 <circle cx="28" cy="28" r="5" fill="#ff5f57"/><circle cx="46" cy="28" r="5" fill="#febc2e"/><circle cx="64" cy="28" r="5" fill="#28c840"/>
-<text x="86" y="32" fill="${C.dim}" font-size="12" ${font}>~/${esc(USER)} <tspan fill="${C.green}">$</tspan> <tspan fill="${C.text}">git activity --live</tspan></text>
-<circle cx="${W - 138}" cy="28" r="4" fill="${C.green}" class="pulse"/>
+<text x="86" y="32" fill="${C.dim}" font-size="12" ${font}>~/${esc(USER)} <tspan fill="${C.accent}">$</tspan> <tspan fill="${C.text}">git activity --live</tspan></text>
+<circle cx="${W - 138}" cy="28" r="4" fill="${C.accent}" class="pulse"/>
 <text x="${W - 24}" y="32" fill="${C.dim}" font-size="11" text-anchor="end" ${font}>LIVE · auto-sync</text>
 ${tilesSvg}
 <text x="${chartX}" y="${chartY - 6}" fill="${C.dim}" font-size="11" letter-spacing="1" ${font}>LAST 26 WEEKS · <tspan fill="${C.text}">${fmt(last30Total)}</tspan> CONTRIBUTIONS</text>

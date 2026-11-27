@@ -1,18 +1,18 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,50:064e3b,100:22c55e&height=220&section=header&text=Alejandro%20Lerma%20Alanis&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=CS%20%40%20Virginia%20Tech%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Builder&descAlignY=58&descSize=18&animation=fadeIn" alt="Alejandro Lerma Alanis" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,50:1e3a8a,100:3b82f6&height=220&section=header&text=Alejandro%20Lerma%20Alanis&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=CS%20%40%20Virginia%20Tech%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Builder&descAlignY=58&descSize=18&animation=fadeIn" alt="Alejandro Lerma Alanis" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/alejandrolerma-dev">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=1200&duration=3200&center=true&vCenter=true&width=640&height=44&color=22C55E&lines=Hey%2C%20I%27m%20Alejandro%20%F0%9F%91%8B;Computer%20Science%20%40%20Virginia%20Tech;Building%20Dormeet%20%E2%80%94%20campus%20life%2C%20connected;AI%20%2F%20ML%20%C2%B7%20full-stack%20%C2%B7%20cloud;Shipping%20things%20people%20actually%20use" alt="typing intro" />
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&pause=1200&duration=3200&center=true&vCenter=true&width=640&height=44&color=3B82F6&lines=Hey%2C%20I%27m%20Alejandro%20%F0%9F%91%8B;Computer%20Science%20%40%20Virginia%20Tech;Building%20Dormeet%20%E2%80%94%20campus%20life%2C%20connected;AI%20%2F%20ML%20%C2%B7%20full-stack%20%C2%B7%20cloud;Shipping%20things%20people%20actually%20use" alt="typing intro" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Virginia%20Tech-Computer%20Science-861F41?style=for-the-badge&labelColor=0b0f14" alt="Virginia Tech" />
-  <img src="https://img.shields.io/badge/Blacksburg-VA-22c55e?style=for-the-badge&labelColor=0b0f14&logo=googlemaps&logoColor=22c55e" alt="Blacksburg, VA" />
-  <img src="https://komarev.com/ghpvc/?username=alejandrolerma-dev&label=profile%20views&color=22c55e&style=for-the-badge&labelColor=0b0f14" alt="profile views" />
+  <img src="https://img.shields.io/badge/Blacksburg-VA-3b82f6?style=for-the-badge&labelColor=0b0f14&logo=googlemaps&logoColor=3b82f6" alt="Blacksburg, VA" />
+  <img src="https://komarev.com/ghpvc/?username=alejandrolerma-dev&label=profile%20views&color=3b82f6&style=for-the-badge&labelColor=0b0f14" alt="profile views" />
 </p>
 
 <br />
@@ -45,14 +45,14 @@ const alejandro = {
       <h3>💬 Dormeet Concierge</h3>
       <p>An AI campus assistant that students talk to over iMessage — answers, reminders and help, right in their texts.</p>
       <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/-LLMs-22c55e?style=flat-square" />
+      <img src="https://img.shields.io/badge/-LLMs-3b82f6?style=flat-square" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🎙️ VT Speech Grader</h3>
       <p>AI-powered speech grading for Virginia Tech courses: transcription, scoring and feedback.</p>
-      <img src="https://img.shields.io/badge/-AI%2FML-22c55e?style=flat-square" />
+      <img src="https://img.shields.io/badge/-AI%2FML-3b82f6?style=flat-square" />
       <img src="https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white" />
     </td>
     <td width="50%" valign="top">
@@ -90,7 +90,7 @@ const alejandro = {
 </p>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-blue.svg" alt="3D contribution calendar" width="100%" />
 </p>
 
 <p align="center">
@@ -107,7 +107,7 @@ const alejandro = {
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:064e3b,100:0b0f14&height=120&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0b0f14&height=120&section=footer" width="100%" alt="" />
 </p>
 
 <p align="center"><sub>Widgets refresh automatically every 6 hours via GitHub Actions.</sub></p>
